@@ -16,7 +16,8 @@ cover:
   caption: "Diálogo, controle parental, pausas e acompanhamento em jogos e IA fazem parte dos combinados em família. Ilustração conceitual; não representa telas de aplicativos."
 video:
   provider: youtube
-  format: standard
+  id: "1bVw852W1AU"
+  format: shorts
   title: "Retrospectiva Cuidado Digital: mediação, conversa e combinados | Cuidado Digital"
 sources:
   - title: "TIC Kids Online Brasil 2025: resumo executivo"
