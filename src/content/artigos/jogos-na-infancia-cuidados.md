@@ -6,7 +6,7 @@ publishedAt: 2026-11-17
 updatedAt: 2026-11-17
 author: "Equipe Cuidado Digital"
 readingMinutes: 10
-featured: true
+featured: false
 draft: false
 cover:
   src: "/media/artigos/jogos-na-infancia-cuidados/capa.svg"

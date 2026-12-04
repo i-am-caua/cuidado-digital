@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Mediação familiar, conversa aberta e combinados em casa</title>
+  <desc id="description">Um guia central com quatro combinados marcados e um escudo dourado no topo, cercado por balões de diálogo com um adulto, uma criança e um coração, além de cartões laterais representando pausas nas telas, jogos e inteligência artificial sobre arcos verdes.</desc>
+  <defs>
+    <linearGradient id="outer-arch" x1="600" y1="72" x2="600" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4C9054"/>
+      <stop offset=".55" stop-color="#388044"/>
+      <stop offset="1" stop-color="#176B2D"/>
+    </linearGradient>
+    <linearGradient id="inner-arch" x1="600" y1="164" x2="600" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#91BA80"/>
+      <stop offset=".5" stop-color="#71A56B"/>
+      <stop offset="1" stop-color="#176B2D"/>
+    </linearGradient>
+    <linearGradient id="gold-grad" x1="560" y1="190" x2="640" y2="290" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE69E"/>
+      <stop offset="1" stop-color="#F2C45F"/>
+    </linearGradient>
+    <linearGradient id="card-fill" x1="600" y1="265" x2="600" y2="635" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F2F9EF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo e arcos verdes compartilhados com a identidade visual do Cuidado Digital. -->
+  <path fill="#176B2D" d="M0 0h1200v720H0z"/>
+  <path d="M132 690V408C132 222 283 72 469 72h262c186 0 337 150 337 336v282H132Z" fill="url(#outer-arch)"/>
+  <path d="M348 690V416c0-139 113-252 252-252s252 113 252 252v274H348Z" fill="url(#inner-arch)"/>
+
+  <!-- Conexões pontilhadas entre os elementos e brilhos decorativos. -->
+  <path d="M402 185c58-48 120-67 198-67s140 19 198 67" stroke="#C3DDB2" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 13"/>
+  <path d="M228 352c-14 30-14 58-2 86M972 352c14 30 14 58 2 86" stroke="#C3DDB2" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 13"/>
+  <path d="M336 530c25 17 50 26 78 30M864 530c-25 17-50 26-78 30" stroke="#C3DDB2" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 13"/>
+  <path d="M600 94v18m-9-9h18M156 382h18m-9-9v18M1044 382h18m-9-9v18" stroke="#C3DDB2" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="496" cy="116" r="5" fill="#F2C45F"/>
+  <circle cx="704" cy="116" r="5" fill="#F2C45F"/>
+  <circle cx="152" cy="586" r="5" fill="#C3DDB2"/>
+  <circle cx="1048" cy="586" r="5" fill="#C3DDB2"/>
+  <circle cx="384" cy="128" r="4" fill="#F9FFF8" opacity=".8"/>
+  <circle cx="816" cy="128" r="4" fill="#F9FFF8" opacity=".8"/>
+
+  <!-- Balão esquerdo: adulto e criança conversando juntos. -->
+  <g transform="translate(-18 0) rotate(-6 292 236)">
+    <path d="M204 154h176c20 0 36 16 36 36v86c0 20-16 36-36 36h-26l14 34-44-34H204c-20 0-36-16-36-36v-86c0-20 16-36 36-36Z" fill="#125523" opacity=".22" transform="translate(6 9)"/>
+    <path d="M204 154h176c20 0 36 16 36 36v86c0 20-16 36-36 36h-26l14 34-44-34H204c-20 0-36-16-36-36v-86c0-20 16-36 36-36Z" fill="#F9FFF8" stroke="#125523" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Adulto -->
+    <circle cx="256" cy="212" r="24" fill="#DCEBD2" stroke="#176B2D" stroke-width="4.5"/>
+    <path d="M214 282v-8c0-24 18-40 42-40s42 16 42 40v8" fill="#DCEBD2" stroke="#176B2D" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Criança -->
+    <circle cx="334" cy="227" r="19" fill="#C3DDB2" stroke="#176B2D" stroke-width="4.5"/>
+    <path d="M300 282v-6c0-19 14-32 34-32s34 13 34 32v6" fill="#C3DDB2" stroke="#176B2D" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Pequeno destaque de afeto entre os dois -->
+    <path d="M295 190c-3-5-10-6-13-1-3 5 2 11 13 18 11-7 16-13 13-18-3-5-10-4-13 1Z" fill="#F2C45F" stroke="#125523" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Balão direito: espaço de confiança e escuta sem medo de castigo. -->
+  <g transform="translate(18 0) rotate(6 908 236)">
+    <path d="M820 154h176c20 0 36 16 36 36v86c0 20-16 36-36 36H874l-44 34 14-34h-24c-20 0-36-16-36-36v-86c0-20 16-36 36-36Z" fill="#125523" opacity=".22" transform="translate(6 9)"/>
+    <path d="M820 154h176c20 0 36 16 36 36v86c0 20-16 36-36 36H874l-44 34 14-34h-24c-20 0-36-16-36-36v-86c0-20 16-36 36-36Z" fill="#F9FFF8" stroke="#125523" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Coração dourado acolhedor -->
+    <path d="M862 216c-9-15-31-16-40-1-9 15 4 34 40 56 36-22 49-41 40-56-9-15-31-14-40 1Z" fill="#F2C45F" stroke="#125523" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M838 214c2-4 7-6 11-4" stroke="#FFF6D1" stroke-width="4" stroke-linecap="round"/>
+    <!-- Linhas de diálogo aberto -->
+    <path d="M918 205h74M918 232h60M918 259h46" stroke="#71A56B" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <!-- Cartão inferior esquerdo: tempo de tela e pausas no celular. -->
+  <g transform="rotate(-7 255 504)">
+    <rect x="179" y="428" width="152" height="152" rx="32" fill="#125523" opacity=".22" transform="translate(6 9)"/>
+    <rect x="179" y="428" width="152" height="152" rx="32" fill="#F9FFF8" stroke="#125523" stroke-width="6"/>
+    <!-- Mini celular em repouso com ícone de pausa -->
+    <rect x="223" y="452" width="64" height="104" rx="13" fill="#DCEBD2" stroke="#176B2D" stroke-width="4.5"/>
+    <rect x="231" y="464" width="48" height="74" rx="7" fill="#176B2D"/>
+    <circle cx="255" cy="501" r="18" fill="#F2C45F"/>
+    <rect x="248" y="492" width="5" height="18" rx="2.5" fill="#125523"/>
+    <rect x="257" y="492" width="5" height="18" rx="2.5" fill="#125523"/>
+    <rect x="247" y="544" width="16" height="4" rx="2" fill="#176B2D"/>
+  </g>
+
+  <!-- Cartão inferior direito: jogos e inteligência artificial com acompanhamento. -->
+  <g transform="rotate(7 945 504)">
+    <rect x="869" y="428" width="152" height="152" rx="32" fill="#125523" opacity=".22" transform="translate(6 9)"/>
+    <rect x="869" y="428" width="152" height="152" rx="32" fill="#F9FFF8" stroke="#125523" stroke-width="6"/>
+    <!-- Brilho de IA dourado -->
+    <path d="m945 446 7 19 19 7-19 7-7 19-7-19-19-7 19-7 7-19Z" fill="#F2C45F" stroke="#125523" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Controle de jogo simplificado -->
+    <path d="M908 504h74c12 0 21 10 21 22l4 20c1 9-6 17-15 17-5 0-10-3-13-7l-10-13h-48l-10 13c-3 4-8 7-13 7-9 0-16-8-15-17l4-20c0-12 9-22 21-22Z" fill="#DCEBD2" stroke="#176B2D" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M917 518v16m-8-8h16" stroke="#176B2D" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="969" cy="521" r="4" fill="#176B2D"/>
+    <circle cx="979" cy="530" r="4" fill="#F2C45F" stroke="#125523" stroke-width="2"/>
+  </g>
+
+  <!-- Quadro central: Os quatro pilares dos combinados da família. -->
+  <g>
+    <!-- Sombra do quadro -->
+    <rect x="415" y="255" width="370" height="392" rx="32" fill="#125523" opacity=".24" transform="translate(8 12)"/>
+    <!-- Corpo do quadro -->
+    <rect x="415" y="255" width="370" height="392" rx="32" fill="url(#card-fill)" stroke="#125523" stroke-width="7"/>
+    <!-- Faixa superior acolhedora -->
+    <path d="M418 287c0-16 13-29 29-29h306c16 0 29 13 29 29v36H418v-36Z" fill="#DCEBD2"/>
+    <path d="M418 323h364" stroke="#C3DDB2" stroke-width="3"/>
+
+    <!-- Selo / Escudo dourado central coroando os combinados -->
+    <path d="M600 186l52 19v39c0 34-52 64-52 64s-52-30-52-64v-39l52-19Z" fill="#125523" opacity=".2" transform="translate(4 6)"/>
+    <path d="M600 186l52 19v39c0 34-52 64-52 64s-52-30-52-64v-39l52-19Z" fill="url(#gold-grad)" stroke="#125523" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M565 214l23-9" stroke="#FFF6D1" stroke-width="4.5" stroke-linecap="round" opacity=".9"/>
+    <path d="m581 244 13 13 26-26" stroke="#125523" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Pilar 1: Controle parental e filtros -->
+    <g>
+      <rect x="443" y="346" width="314" height="60" rx="16" fill="#E9F4E5" stroke="#C3DDB2" stroke-width="2.5"/>
+      <rect x="455" y="356" width="40" height="40" rx="11" fill="#DCEBD2" stroke="#176B2D" stroke-width="3"/>
+      <path d="M475 364l13 5v9c0 8-13 14-13 14s-13-6-13-14v-9l13-5Z" fill="#4C9054" stroke="#125523" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect x="511" y="366" width="142" height="9" rx="4.5" fill="#4C9054"/>
+      <rect x="511" y="382" width="102" height="7" rx="3.5" fill="#91BA80"/>
+      <circle cx="725" cy="376" r="15" fill="#F2C45F" stroke="#125523" stroke-width="3"/>
+      <path d="m718 376 5 5 10-10" stroke="#125523" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Pilar 2: Tempo de tela e pausas -->
+    <g>
+      <rect x="443" y="420" width="314" height="60" rx="16" fill="#E9F4E5" stroke="#C3DDB2" stroke-width="2.5"/>
+      <rect x="455" y="430" width="40" height="40" rx="11" fill="#DCEBD2" stroke="#176B2D" stroke-width="3"/>
+      <circle cx="475" cy="450" r="12" fill="#F9FFF8" stroke="#125523" stroke-width="2.8"/>
+      <path d="M475 443v7l5 3" stroke="#176B2D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="511" y="440" width="158" height="9" rx="4.5" fill="#4C9054"/>
+      <rect x="511" y="456" width="114" height="7" rx="3.5" fill="#91BA80"/>
+      <circle cx="725" cy="450" r="15" fill="#F2C45F" stroke="#125523" stroke-width="3"/>
+      <path d="m718 450 5 5 10-10" stroke="#125523" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Pilar 3: Atenção em jogos e IA -->
+    <g>
+      <rect x="443" y="494" width="314" height="60" rx="16" fill="#E9F4E5" stroke="#C3DDB2" stroke-width="2.5"/>
+      <rect x="455" y="504" width="40" height="40" rx="11" fill="#DCEBD2" stroke="#176B2D" stroke-width="3"/>
+      <path d="m475 511 4 9 9 4-9 4-4 9-4-9-9-4 9-4 4-9Z" fill="#F2C45F" stroke="#125523" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect x="511" y="514" width="132" height="9" rx="4.5" fill="#4C9054"/>
+      <rect x="511" y="530" width="96" height="7" rx="3.5" fill="#91BA80"/>
+      <circle cx="725" cy="524" r="15" fill="#F2C45F" stroke="#125523" stroke-width="3"/>
+      <path d="m718 524 5 5 10-10" stroke="#125523" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Pilar 4: Diálogo aberto -->
+    <g>
+      <rect x="443" y="568" width="314" height="60" rx="16" fill="#E9F4E5" stroke="#C3DDB2" stroke-width="2.5"/>
+      <rect x="455" y="578" width="40" height="40" rx="11" fill="#DCEBD2" stroke="#176B2D" stroke-width="3"/>
+      <path d="M463 589h24v15h-8l-6 5v-5h-10v-15Z" fill="#71A56B" stroke="#125523" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect x="511" y="588" width="148" height="9" rx="4.5" fill="#4C9054"/>
+      <rect x="511" y="604" width="118" height="7" rx="3.5" fill="#91BA80"/>
+      <circle cx="725" cy="598" r="15" fill="#F2C45F" stroke="#125523" stroke-width="3"/>
+      <path d="m718 598 5 5 10-10" stroke="#125523" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
